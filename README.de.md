@@ -1,6 +1,23 @@
-# Aether (dsh-codex)
+# Aether
 
-[English and full documentation](README.md)
+[English and full documentation](README.md) · [Mac-Vorschau](https://github.com/NavidYSZ/dsh-codex-rs/releases) · [Aus dem Quellcode bauen](README.md#build-from-source) · [Mitmachen](CONTRIBUTING.md)
+
+Aether ist ein quelloffener Coding-Agent in Rust. Du kannst ihn als native
+Mac-App, im Terminal oder im Browser nutzen. Während der Agent arbeitet,
+kannst du den laufenden Auftrag ergänzen oder die nächste Aufgabe vormerken.
+Deine Nachrichten bleiben sichtbar, bis der Agent sie übernimmt oder du sie
+entfernst.
+
+**Welche Version brauche ich?** Die [Mac-Vorschau](https://github.com/NavidYSZ/dsh-codex-rs/releases)
+läuft auf Apple Silicon ab macOS 14. Diese Anleitung beschreibt den Stand
+auf `main`. Im [Changelog](CHANGELOG.md) siehst du, was in deiner Version
+enthalten ist und für welche Änderungen du Aether selbst bauen musst.
+
+[NavidYSZ](https://github.com/NavidYSZ) betreut Aether und veröffentlicht
+die Mac-Versionen. Du kannst [Fehler melden](https://github.com/NavidYSZ/dsh-codex-rs/issues)
+oder [einen Test ohne API-Schlüssel ausführen](CONTRIBUTING.md#run-a-focused-test).
+Die [automatisierten Tests](https://github.com/NavidYSZ/dsh-codex-rs/actions/workflows/ci.yml)
+laufen auf Linux und macOS.
 
 **Aether ist eine eigenständige App.** Sie wird neben DeepSeek Harness
 installiert und hat eigene Chats, Einstellungen und Zugangsdaten unter

@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## 0.3.0-alpha.4 — 2026-12-16
+
+This preview adds the Pi engine, multi-step orchestration for DSH chats,
+and optional iPhone pairing. The iPhone client is available as source in
+`ios/`. The release downloads contain the macOS app. See the
+[contributor guide](CONTRIBUTING.md) to run an orchestration regression
+test with a local mock model.
+
 - **Orchestration runs (an Aether feature, ARTEX-inspired)**: a new mode for
   larger multi-step work in any Standard chat. A run is a durable contract in
   the session's event log (`orchestration/change`, strict replay fold): one

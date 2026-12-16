@@ -1,18 +1,29 @@
-# Aether (dsh-codex)
+# Aether
 
-[Deutsch](README.de.md)
+[Deutsch](README.de.md) · [macOS preview](https://github.com/NavidYSZ/dsh-codex-rs/releases) · [Build from source](#build-from-source) · [Contribute](CONTRIBUTING.md)
 
-A standalone coding agent with a native macOS app, a web interface and a Rust
-CLI. It supports DeepSeek and additional configured model providers, MCP,
-skills, subagents, goals and schedules.
+Aether is an open-source coding agent written in Rust. Run it in the native
+macOS app, a terminal or a web browser. While the agent works, you can steer
+the current task or queue a follow-up. Pending messages stay visible until the
+agent accepts them or you remove them.
 
-**Aether installs alongside DeepSeek Harness.** It has its own application ID
-and stores chats and settings in `~/.dsh-codex`. The repository and executable
-retain the technical name `dsh-codex`.
+**Which version should I use?** The [macOS preview](https://github.com/NavidYSZ/dsh-codex-rs/releases)
+runs on Apple Silicon with macOS 14 or later. This README describes `main`.
+Check the [changelog](CHANGELOG.md) to see which changes are included in
+your download and which still require a source build.
 
-Looking for the extension to the original DeepSeek Harness? That is the
-separate [dsh-codex plugin](https://github.com/NavidYSZ/dsh-codex).
-The plugin installation instructions do not install Aether.
+[NavidYSZ](https://github.com/NavidYSZ) maintains Aether and publishes the
+macOS builds. [Report an issue](https://github.com/NavidYSZ/dsh-codex-rs/issues)
+or [run a test without an API key](CONTRIBUTING.md#run-a-focused-test).
+[CI](https://github.com/NavidYSZ/dsh-codex-rs/actions/workflows/ci.yml)
+checks Linux and macOS.
+
+Aether works with DeepSeek and other configured providers. It supports MCP,
+skills, subagents, goals and schedules. It installs alongside DeepSeek Harness
+and stores chats and settings in `~/.dsh-codex`. The repository is
+`dsh-codex-rs` and the executable is `dsh-codex`. To extend an existing
+DeepSeek Harness installation, see the separate
+[dsh-codex plugin](https://github.com/NavidYSZ/dsh-codex).
 
 > Preview software. Not affiliated with OpenAI or DeepSeek. “Codex” is an
 > OpenAI trademark. This project contains no OpenAI Codex code or assets.

@@ -1,0 +1,43 @@
+name: Bug report
+description: Help reproduce a problem in Aether. English or German is fine.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use sample data. Omit API keys, pairing links, private paths and full chat logs.
+        Keep security-sensitive details out of this public form.
+  - type: input
+    id: version
+    attributes:
+      label: Aether version or commit
+      placeholder: "e.g. v0.3.0-alpha.3 or a short commit SHA"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and interface
+      description: Include the engine and mode if you know them.
+      placeholder: "e.g. macOS 15, Apple Silicon, desktop app, Standard"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: What can someone else do in a clean sample project to see this?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: If you include an error message, remove personal or sensitive details.
+    validations:
+      required: true
